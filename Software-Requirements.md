@@ -14,13 +14,13 @@
 
 # Non-Functional Requirements
 
-* The bill organizer must be robust, ie. it doesn’t have bugs that crash the whole system and ideally it doesn’t have bugs at all.
-  * Measurement: unit tests + integration tests
-* The bill organizer must be intuitive to use and user-friendly.
-  * Measurement: usability tests?
+* The bill organizer must be robust, ie. it doesn’t have bugs that crash the whole system and ideally it doesn’t have bugs at all.  
+Measurement: unit tests + integration tests
+* The bill organizer must be intuitive to use and user-friendly.  
+Measurement: usability tests?
 * The bill organizer must uphold privacy so that only the authorized person can access his/her data
-* The bill organizer must be secure so that it’s difficult to crack the system and extract valuable data
-  * Measurement: penetration tests
+* The bill organizer must be secure so that it’s difficult to crack the system and extract valuable data.  
+Measurement: penetration tests
 * The bill organizer should be scalable -- can handle up to 10K users (for now?)
 * Strong user password requirements (length, special characters etc)
 * Inactivity timeouts ??
