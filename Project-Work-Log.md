@@ -1,5 +1,25 @@
-# Week1:
+# Week 1
 
-## [@TeddyHartanto](https://github.com/TeddyHartanto):
-+ Commit `64ebadf`: to do this and that
-+ Resolved Issue `#1` by doing something
+## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
++ Brainstormed on software requirements
++ Interviewed Prof Ooi to understand the problem better and to elicit software requirements
++ Worked on Software Requirements document
+
+
+
+# Week 2
+
+## [Charlene](https://github.com/chaejinkeyne):
+
+## [Kenan](https://github.com/dev-seahouse):
+
+## [Teddy](https://github.com/TeddyHartanto):
++ Designed the interview questions
+
+## [Xin Ai](https://github.com/lmxn):
+
+## [Yan Ling](https://github.com/eatedcookie):
++ Designed the UI prototype (first-draft) of the bill-organizer
+
+## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
++ Discussed about the UI prototype
