@@ -4,13 +4,14 @@
 * Provide insights from bills for personal financial management
 * Automated bill categorization and organization
 
-# Requirement Gathering Process
+# Requirement Gathering 
 
-**Brainstorming**
-**14 - 16 Jan** -- Brainstorming on our own, coming up with questions and have our own understanding of the project
+* **Brainstormed** on our own, coming up with questions and have our own understanding of the project
+* **Interviewed** prof to understand the problem better and discussing about the solution
+* **Analyzed** competing products' UI
 
-**Interviews**
-**17 Jan** -- Meeting with prof
+# Glossary
+
 
 # Non-Functional Requirements
 
