@@ -14,6 +14,7 @@
 ## [Kenan](https://github.com/dev-seahouse):
 
 ## [Teddy](https://github.com/TeddyHartanto):
++ Defined the glossary of the software requirements
 + Designed the interview questions
 
 ## [Xin Ai](https://github.com/lmxn):
@@ -22,4 +23,5 @@
 + Designed the UI prototype (first-draft) of the bill-organizer
 
 ## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
++ Discussed the glossary of the software requirements
 + Discussed about the UI prototype
