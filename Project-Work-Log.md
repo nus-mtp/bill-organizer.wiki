@@ -1,4 +1,4 @@
-# Week 1
+# Week 2
 
 ## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
 + Brainstormed on software requirements
@@ -7,9 +7,10 @@
 
 
 
-# Week 2
+# Week 3
 
 ## [Charlene](https://github.com/chaejinkeyne):
++ Refine and added more interview questions
 
 ## [Kenan](https://github.com/dev-seahouse):
 
