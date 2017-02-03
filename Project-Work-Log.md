@@ -22,10 +22,13 @@
 - [x] design interview questions
 
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Xin Ai](https://github.com/lmxn)
-- [x] design and draw ERD diagram
+- [x] design ER diagram
+- [x] draw ER diagram
 
 [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto)
-- [x] design and draw architectural diagram
+- [x] discuss software architecure
+- [x] design architectural diagram (component diagram)
+- [x] draw architectural diagram (component diagram)
 
 [@Charlene](https://github.com/chaejinkeyne):
 - [x] refine interview questions
@@ -37,8 +40,9 @@
 - [x] review & break down requirement specifications
 - [x] raise awareness on potential risks and challenges (e.g duplicate bill org)
 
-[@Yan Ling](https://github.com/eatedcookie):
+[@Yan Ling](https://github.com/eatedcookie)
 - [x] design user interaction
+- [x] draw ui wireframe
 - [x] draft ui prototype
 - [x] prototype ui interface with photoshop
 
@@ -46,24 +50,24 @@
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
 - [x] discuss non-functional requirements
 - [x] research, and decide implementation stack,framework and library
-- [x] discuss possible backend implimentation
+- [x] discuss back-end implementation
+- [x] discuss component diagram
+- [x] conduct interviews
+- [x] add user requirements to Github
+- [x] assign product backlog items for sprint 1 on week 5
 
 [@Teddy](https://github.com/TeddyHartanto)
+- [x] modify architectural diagram (component diagram)
 
+[@Charlene](https://github.com/chaejinkeyne)
 
+[@Kenan](https://github.com/dev-seahouse)
+- [x] create ui style guide with illustrator
+- [x] modify mission statement and objective
+- [x] modify functional and non-functional requirement (break down)
 
+[@Yan Ling](https://github.com/eatedcookie)
+- [x] draw mid fidelity ui prototype
 
+[@Xin Ai](https://github.com/lmxn)
 
-## [Charlene](https://github.com/chaejinkeyne):
-
-## [Kenan](https://github.com/dev-seahouse):
-
-## [Teddy](https://github.com/TeddyHartanto):
-
-## [Xin Ai](https://github.com/lmxn):
-
-## [Yan Ling](https://github.com/eatedcookie):
-
-## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
-+ Added user requirements to Github
-+ Sprint planning for week 5
