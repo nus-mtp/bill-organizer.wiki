@@ -60,6 +60,8 @@
 - [x] modify architectural diagram (component diagram)
 
 [@Charlene](https://github.com/chaejinkeyne)
+- [x] transfer documents into github
+- [x] format and organize wiki structure
 
 [@Kenan](https://github.com/dev-seahouse)
 - [x] design brand style guide
