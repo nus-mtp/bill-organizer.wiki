@@ -9,4 +9,5 @@
 5. [User Interface Design](https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design)  
     5.1 [Wire Frame](https://github.com/nus-mtp/bill-organizer/wiki/5.1-Wire-Frame)  
     5.2 [Brand Style Guide](https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide)  
-    5.3 [User Interface Prototype](https://github.com/nus-mtp/bill-organizer/wiki/5.3-User-Interface-Prototype)  
+    5.3 [User Interface Prototype](https://github.com/nus-mtp/bill-organizer/wiki/5.3-User-Interface-Prototype) 
+4. [Developer Guide](https://github.com/nus-mtp/bill-organizer/wiki/6.-Developer-Guide) 
