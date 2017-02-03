@@ -1,11 +1,8 @@
 # Week 2
-***
+
 ## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
 + Brainstormed on software requirements
 + Interviewed Prof Ooi to understand the problem better and to elicit software requirements
-+ Worked on Software Requirements document
-
-
 
 # Week 3
 
