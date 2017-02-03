@@ -14,16 +14,18 @@
 - [x] discuss potential issues and challenges
 - [x] add functional requirements
 - [x] add non-functional requirements
+- [x] analyse bill and statement samples
+- [x] discuss implementation stack, framework and library
 
 [@Teddy](https://github.com/TeddyHartanto):
 - [x] design the glossary of the software requirements
 - [x] design interview questions
 
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Xin Ai](https://github.com/lmxn)
-- [x] design ERD diagram
+- [x] design and draw ERD diagram
 
 [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto)
-- [x] design architectural diagram
+- [x] design and draw architectural diagram
 
 [@Charlene](https://github.com/chaejinkeyne):
 - [x] refine interview questions
@@ -33,6 +35,7 @@
 [@Kenan](https://github.com/dev-seahouse)
 - [x] review & comment interview questions 
 - [x] review & break down requirement specifications
+- [x] raise awareness on potential risks and challenges (e.g duplicate bill org)
 
 [@Yan Ling](https://github.com/eatedcookie):
 - [x] design user interaction
@@ -40,7 +43,17 @@
 - [x] prototype ui interface with photoshop
 
 # Week 4
-[@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
+[@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
+- [x] discuss non-functional requirements
+- [x] research, and decide implementation stack,framework and library
+- [x] discuss possible backend implimentation
+
+[@Teddy](https://github.com/TeddyHartanto)
+
+
+
+
+
 ## [Charlene](https://github.com/chaejinkeyne):
 
 ## [Kenan](https://github.com/dev-seahouse):
