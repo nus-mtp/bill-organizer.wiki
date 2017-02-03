@@ -1,4 +1,4 @@
-# Week 2
+# Week 2 - Mission objective and Goal Setting
 
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
 - [x] define mission goal and objective
@@ -6,7 +6,7 @@
 - [x] conduct brief interview with Prof Ooi to understand the problem better and to elicit software requirements
 - [x] research on existing prodcuts and solutions on the market
 
-# Week 3
+# Week 3 Requirement analysis and product design
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
 - [x] discuss software requirements glossary
 - [x] discuss UI interaction flow
@@ -46,7 +46,7 @@
 - [x] draft ui prototype
 - [x] prototype ui interface with photoshop
 
-# Week 4
+# Week 4 - Software design and User expeience Design 
 [@Charlene](https://github.com/chaejinkeyne) | [@Kenan](https://github.com/dev-seahouse) | [@Teddy](https://github.com/TeddyHartanto) | [@Xin Ai](https://github.com/lmxn) | [@Yan Ling](https://github.com/eatedcookie)
 - [x] discuss non-functional requirements
 - [x] research, and decide implementation stack,framework and library
