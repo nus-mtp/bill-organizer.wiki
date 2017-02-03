@@ -8,8 +8,8 @@
 
 
 
-[intro]: https://github.com/nus-mtp/bill-organizer.wiki.git/1.-Introduction
-[projectlog]: https://github.com/nus-mtp/bill-organizer.wiki.git/2.-Project-Work-Log
-[requirement]: https://github.com/nus-mtp/bill-organizer.wiki.git/3.-Requirement-Specifications
-[softwaredesign]: https://github.com/nus-mtp/bill-organizer.wiki.git/4.-System-Design
-[uidesign]: https://github.com/nus-mtp/bill-organizer.wiki.git/5.-User-Interface-Design
+[intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
+[projectlog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
+[requirement]: https://github.com/nus-mtp/bill-organizer/wiki/3.-Requirement-Specifications
+[softwaredesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.-System-Design
+[uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
