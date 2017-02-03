@@ -1,28 +1,35 @@
 # Week 2
 
-## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
-+ Brainstormed on software requirements
-+ Interviewed Prof Ooi to understand the problem better and to elicit software requirements
+[#Charlene](https://github.com/chaejinkeyne) [#Kenan](https://github.com/dev-seahouse) [#teddy](https://github.com/TeddyHartanto) [#Xin Ai](https://github.com/lmxn) [#Yan Ling](https://github.com/eatedcookie):
+[x] define mission goal and objective
+[x] define functional requirements
+[x] conduct brief interview with Prof Ooi to understand the problem better and to elicit software requirements
+[x] research on existing prodcuts and solutions on the market
 
 # Week 3
+[#Charlene](https://github.com/chaejinkeyne), [#Kenan](https://github.com/dev-seahouse), [#Teddy](https://github.com/TeddyHartanto), [#Xin Ai](https://github.com/lmxn), [#Yan Ling](https://github.com/eatedcookie):
++ discuss software requirements glossary
++ discuss about the UI prototype
 
-## [Charlene](https://github.com/chaejinkeyne):
-+ Refine and added more interview questions
+[@Charlene](https://github.com/chaejinkeyne):
++ refine interview questions
++ add interview questions
 
-## [Kenan](https://github.com/dev-seahouse):
+[@Kenan](https://github.com/dev-seahouse):
++ review interview questions
++ comment interview questions 
 
-## [Teddy](https://github.com/TeddyHartanto):
-+ Defined the glossary of the software requirements
-+ Designed the interview questions
+@[Teddy](https://github.com/TeddyHartanto):
++ design the glossary of the software requirements
++ design the interview questions
 
 ## [Xin Ai](https://github.com/lmxn):
++
 
 ## [Yan Ling](https://github.com/eatedcookie):
 + Designed the UI prototype (first-draft) of the bill-organizer
 
-## As a team -- [Charlene](https://github.com/chaejinkeyne), [Kenan](https://github.com/dev-seahouse), [Teddy](https://github.com/TeddyHartanto), [Xin Ai](https://github.com/lmxn), [Yan Ling](https://github.com/eatedcookie):
-+ Discussed the glossary of the software requirements
-+ Discussed about the UI prototype
+
 
 
 
