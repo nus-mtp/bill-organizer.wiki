@@ -62,12 +62,16 @@
 [@Charlene](https://github.com/chaejinkeyne)
 
 [@Kenan](https://github.com/dev-seahouse)
-- [x] create ui style guide with illustrator
+- [x] design brand style guide
+- [x] create brand style guide with adobe illustrator
 - [x] modify mission statement and objective
 - [x] modify functional and non-functional requirement (break down)
+- [x] add abuser stories
 
 [@Yan Ling](https://github.com/eatedcookie)
-- [x] draw mid fidelity ui prototype
+- [x] re-design user interaction from feedbacks
+- [x] draw mid fidelity ui prototype with adobe photoshop
 
 [@Xin Ai](https://github.com/lmxn)
+- [x] refine ER diagram
 
