@@ -4,11 +4,11 @@
 2. [Project Work Log][worklog] 
 3. [Requirement Specifications][req]      
 4. [Software System Design][softdesign]  
-    4.1 [System Architectural Design][systemdesign]   
+    4.1 [System Architectural Design][sysdesign]   
     4.2 [Database Design][dbdesign]  
 5. [User Interface Design][uidesign]  
     5.1 [Wire Frame][wireframe]  
-    5.2 [Brand Style Guide][styleguide] 
+    5.2 [Brand Style Guide][styleguide]  
     5.3 [User Interface Prototype][uiproto] 
 6. [Developer Guide][devguide]
 
