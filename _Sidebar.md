@@ -4,18 +4,13 @@
 2. [Project Work Log][projectlog]
 3. [Requirement Specifications][requirement]
 4. [Software System Design][softwaredesign]
-
-	4.1 [System Architectural Design][systemarcdesign]
-	4.2 [Database Design][dbdesign]
-
+	  4.1 [System Architectural Design][systemarcdesign]
+	  4.2 [Database Design][dbdesign]
 5. [User Interface Design][uidesign]
-
-	5.1 [Wire Frame][wireframe]
-	5.2 [Brand Style Guide][styleguide]
-	5.3 [User Interface Prototype][uiproto]
-
-
-
+	  5.1 [Wire Frame][wireframe]
+	  5.2 [Brand Style Guide][styleguide]
+	  5.3 [User Interface Prototype][uiproto]
+	  
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [projectlog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
 [requirement]: https://github.com/nus-mtp/bill-organizer/wiki/3.-Requirement-Specifications
