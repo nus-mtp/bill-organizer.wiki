@@ -16,8 +16,9 @@
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
 [req]: https://github.com/nus-mtp/bill-organizer/wiki/3.-Requirement-Specifications
 [softdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.-Software-Design-Specifications
-[sysdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.1-System-Architectural-Design
-[erdiagram]: https://github.com/nus-mtp/bill-organizer/wiki/4.2-Entity-Relationship-Diagram
+[techused]: https://github.com/nus-mtp/bill-organizer/wiki/4.1.-Technologies-Used
+[sysdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.2-System-Architectural-Design
+[erdiagram]: https://github.com/nus-mtp/bill-organizer/wiki/4.3-Entity-Relationship-Diagram
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
 [wireframe]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-Wire-Frame
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
