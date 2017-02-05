@@ -7,8 +7,8 @@
     4.1 [Technologies Used][techused]  
     4.2 [System Architectural Design][sysdesign]   
     4.3 [Entity Relationship Diagram][erdiagram]  
-5. [User Interface Design][uidesign]  
-    5.1 [User Interface Prototype][uiproto] 
+5. [User Interface Design][uidesign]   
+    5.1 [User Interface Prototype][uiproto]  
     5.2 [Brand Style Guide][styleguide]  
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
