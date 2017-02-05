@@ -1,1 +1,1 @@
-🦉 Team Elegant Owls © 2017
+ Team Elegant Owls © 2017
