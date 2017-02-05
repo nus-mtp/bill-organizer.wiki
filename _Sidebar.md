@@ -4,7 +4,7 @@
 2. [Project Work Log][worklog] 
 3. [Requirement Specifications][req]      
 4. [Software Design Specifications][softdesign]  
-    4.1 [Technologies Used][techused]
+    4.1 [Technologies Used][techused]  
     4.2 [System Architectural Design][sysdesign]   
     4.3 [Entity Relationship Diagram][erdiagram]  
 5. [User Interface Design][uidesign]  
