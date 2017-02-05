@@ -8,7 +8,6 @@
     4.2 [System Architectural Design][sysdesign]   
     4.3 [Entity Relationship Diagram][erdiagram]  
 5. [User Interface Design][uidesign]  
-    <-- 5.1 [Wire Frame][wireframe]  -->
     5.1 [Brand Style Guide][styleguide]  
     5.2 [User Interface Prototype][uiproto] 
 
@@ -20,9 +19,8 @@
 [sysdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.2-System-Architectural-Design
 [erdiagram]: https://github.com/nus-mtp/bill-organizer/wiki/4.3-Entity-Relationship-Diagram
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
-[wireframe]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-Wire-Frame
-[styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
-[uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.3-User-Interface-Prototype
+[styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-Brand-Style-Guide
+[uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-User-Interface-Prototype
 
 
 
