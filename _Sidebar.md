@@ -11,7 +11,6 @@
     5.1 [Wire Frame][wireframe]  
     5.2 [Brand Style Guide][styleguide]  
     5.3 [User Interface Prototype][uiproto] 
-6. [Developer Guide][devguide]
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
@@ -24,7 +23,6 @@
 [wireframe]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-Wire-Frame
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
 [uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.3-User-Interface-Prototype
-[devguide]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Developer-Guide
 
 
 
