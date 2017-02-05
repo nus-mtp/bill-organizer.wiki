@@ -3,7 +3,7 @@
 1. [Introduction][intro] 
 2. [Project Work Log][worklog] 
 3. [Requirement Specifications][req]      
-4. [Software System Design][softdesign]  
+4. [Software Design Specifications][softdesign]  
     4.1 [System Architectural Design][sysdesign]   
     4.2 [Database Design][dbdesign]  
 5. [User Interface Design][uidesign]  
@@ -15,8 +15,8 @@
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
 [req]: https://github.com/nus-mtp/bill-organizer/wiki/3.-Requirement-Specifications
-[softdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.-System-Design
-[sysdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.1-User-Interface-Design
+[softdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.-Software-Design-Specifications
+[sysdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.1-System-Architectural-Design
 [dbdesign]: https://github.com/nus-mtp/bill-organizer/wiki/4.2-Database-Design
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
 [wireframe]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-Wire-Frame
