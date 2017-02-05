@@ -1,4 +1,4 @@
-📑TOC
+TOC
 
 1. [Introduction][intro] 
 2. [Project Work Log][worklog] 
