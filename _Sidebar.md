@@ -10,6 +10,7 @@
 5. [User Interface Design][uidesign]   
     5.1 [User Interface Prototype][uiproto]  
     5.2 [Brand Style Guide][styleguide]  
+6. [Evaluation][eval]
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
@@ -21,7 +22,7 @@
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
 [uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-User-Interface-Prototype
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
-
+[eval]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Evaluation
 
 
 
