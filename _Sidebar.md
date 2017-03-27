@@ -10,8 +10,9 @@
 5. [User Interface Design][uidesign]   
     5.1 [User Interface Prototype][uiproto]  
     5.2 [Brand Style Guide][styleguide]  
-6. [Evaluation][evaluation]
-    6.1 [Heuristic Evaluation][heuristic]
+6. [Evaluation][evaluation]  
+    6.1 [Heuristic Evaluation][heuristics]
+
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
