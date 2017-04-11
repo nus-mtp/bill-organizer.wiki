@@ -12,7 +12,8 @@
     5.2 [Brand Style Guide][styleguide]  
 6. [Evaluation][evaluation]  
     6.1 [Heuristic Evaluation][heuristics]  
-    6.2 [System Usability Scale][sus]
+    6.2 [System Usability Scale][sus]  
+    6.3 [Think Aloud Protocol][thinkaloud]
 
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
@@ -28,5 +29,5 @@
 [evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Evaluation
 [heuristics]: https://github.com/nus-mtp/bill-organizer/wiki/6.1-Heuristic-Evaluation
 [sus]: https://github.com/nus-mtp/bill-organizer/wiki/6.2-System-Usability-Scale
-
+[thinkaloud]: https://github.com/nus-mtp/bill-organizer/wiki/6.3-Think-Aloud-Protocol
 
