@@ -11,7 +11,8 @@
     5.1 [User Interface Prototype][uiproto]  
     5.2 [Brand Style Guide][styleguide]  
 6. [Evaluation][evaluation]  
-    6.1 [Heuristic Evaluation][heuristics]
+    6.1 [Heuristic Evaluation][heuristics]  
+    6.2 [System Usability Scale][sus]
 
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
@@ -26,5 +27,6 @@
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
 [evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Evaluation
 [heuristics]: https://github.com/nus-mtp/bill-organizer/wiki/6.1-Heuristic-Evaluation
+[sus]: https://github.com/nus-mtp/bill-organizer/wiki/6.2-System-Usability-Scale
 
 
