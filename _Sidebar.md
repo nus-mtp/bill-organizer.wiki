@@ -10,7 +10,7 @@
 5. [User Interface Design][uidesign]   
     5.1 [User Interface Prototype][uiproto]  
     5.2 [Brand Style Guide][styleguide]  
-6. [Evaluation][evaluation]  
+6. [Usability Evaluation][evaluation]  
     6.1 [Heuristic Evaluation][heuristics]  
     6.2 [System Usability Scale][sus]  
     6.3 [Think Aloud Protocol][thinkaloud]
@@ -26,7 +26,7 @@
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
 [uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-User-Interface-Prototype
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
-[evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Usability-Evaluation
+[evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Evaluation
 [heuristics]: https://github.com/nus-mtp/bill-organizer/wiki/6.1-Heuristic-Evaluation
 [sus]: https://github.com/nus-mtp/bill-organizer/wiki/6.2-System-Usability-Scale
 [thinkaloud]: https://github.com/nus-mtp/bill-organizer/wiki/6.3-Think-Aloud-Protocol
