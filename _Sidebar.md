@@ -15,7 +15,7 @@
     6.2 [System Usability Scale][sus]  
     6.3 [Think Aloud Protocol][thinkaloud]
 7. [Robustness and Efficiency Evaluation][performance]
-
+8. [Security Evaluation][security]
 
 [intro]: https://github.com/nus-mtp/bill-organizer/wiki/1.-Introduction
 [worklog]: https://github.com/nus-mtp/bill-organizer/wiki/2.-Project-Work-Log
@@ -32,4 +32,4 @@
 [sus]: https://github.com/nus-mtp/bill-organizer/wiki/6.2-System-Usability-Scale
 [thinkaloud]: https://github.com/nus-mtp/bill-organizer/wiki/6.3-Think-Aloud-Protocol
 [performance]: https://github.com/nus-mtp/bill-organizer/wiki/7.-Robustness-and-Efficiency-Evaluation
-
+[security]: https://github.com/nus-mtp/bill-organizer/wiki/8.-Security-Evaluation
