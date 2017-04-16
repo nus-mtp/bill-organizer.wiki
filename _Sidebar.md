@@ -26,7 +26,7 @@
 [uidesign]: https://github.com/nus-mtp/bill-organizer/wiki/5.-User-Interface-Design
 [uiproto]: https://github.com/nus-mtp/bill-organizer/wiki/5.1-User-Interface-Prototype
 [styleguide]: https://github.com/nus-mtp/bill-organizer/wiki/5.2-Brand-Style-Guide
-[evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Evaluation
+[evaluation]: https://github.com/nus-mtp/bill-organizer/wiki/6.-Usability-Evaluation
 [heuristics]: https://github.com/nus-mtp/bill-organizer/wiki/6.1-Heuristic-Evaluation
 [sus]: https://github.com/nus-mtp/bill-organizer/wiki/6.2-System-Usability-Scale
 [thinkaloud]: https://github.com/nus-mtp/bill-organizer/wiki/6.3-Think-Aloud-Protocol
